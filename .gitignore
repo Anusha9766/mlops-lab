@@ -3,3 +3,7 @@ __pycache__/
 *.pyc
 .ipynb__checkpoints/
 hello.txt
+data/raw/
+data/processed/
+models/
+.env
